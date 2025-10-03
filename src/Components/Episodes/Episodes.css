@@ -1,0 +1,13 @@
+.episodes li {
+  list-style: none;
+  list-style-type: none;
+  border: 1px solid black;
+  margin: 5px;
+  padding: 2px;
+  border-radius: 3px;
+  min-width: 10rem;
+}
+
+.episodes li:hover {
+  background-color: rgb(214, 245, 255);
+}
